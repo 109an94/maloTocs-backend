@@ -1,0 +1,24 @@
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_URI}
+  application:
+    name: malotocs-mvp
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: "gpt-4o-mini"
+  docker:
+      compose:
+        enabled: false
+
+malotocs:
+  s3:
+    bucket: ${S3_BUCKET}
+    region: ap-northeast-2
+  #  public-url-base:
+    presign-ttl-seconds: 900
+    access-key: ${S3_ACCESS_KEY}
+    secret-key: ${S3_SECRET_KEY}
